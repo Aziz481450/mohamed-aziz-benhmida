@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="500" viewBox="0 0 340 500" role="img" aria-label="Tunisia Heritage Intelligence">
+<defs>
+<linearGradient id="metal" >
+<stop offset="0%" stop-color="#242336"/>
+<stop offset="5%" stop-color="#5b5e7b"/>
+<stop offset="12%" stop-color="#c2bfc7"/>
+<stop offset="22%" stop-color="#ffffff"/>
+<stop offset="27%" stop-color="#c7cae2"/>
+<stop offset="40%" stop-color="#61677c"/>
+<stop offset="57%" stop-color="#9097ae"/>
+<stop offset="70%" stop-color="#f0f8ff"/>
+<stop offset="87%" stop-color="#c9d6e3"/>
+<stop offset="95%" stop-color="#555769"/>
+<stop offset="100%" stop-color="#6d7589"/>
+</linearGradient>
+<linearGradient id="gloss" >
+<stop offset="0%" stop-color="#0c082b" stop-opacity=".48"/>
+<stop offset="4%" stop-color="#363147" stop-opacity=".18"/>
+<stop offset="10%" stop-color="#ffffff" stop-opacity=".08"/>
+<stop offset="16%" stop-color="#ffffff" stop-opacity=".34"/>
+<stop offset="18%" stop-color="#ffffff" stop-opacity=".1"/>
+<stop offset="24%" stop-color="#ffffff" stop-opacity=".03"/>
+<stop offset="34%" stop-color="#140a35" stop-opacity=".09"/>
+<stop offset="51%" stop-color="#ffffff" stop-opacity="0"/>
+<stop offset="70%" stop-color="#ffffff" stop-opacity=".08"/>
+<stop offset="78%" stop-color="#ffffff" stop-opacity=".27"/>
+<stop offset="82%" stop-color="#ffffff" stop-opacity=".03"/>
+<stop offset="94%" stop-color="#0c0924" stop-opacity=".35"/>
+<stop offset="100%" stop-color="#231c4b" stop-opacity=".16"/>
+</linearGradient>
+<linearGradient id="top" x2="0" y2="1">
+<stop offset="0%" stop-color="#0e1233" stop-opacity=".44"/>
+<stop offset="6%" stop-color="#ffffff" stop-opacity=".12"/>
+<stop offset="13%" stop-color="#ffffff" stop-opacity="0"/>
+<stop offset="79%" stop-color="#ffffff" stop-opacity="0"/>
+<stop offset="96%" stop-color="#11082d" stop-opacity=".18"/>
+<stop offset="100%" stop-color="#150a28" stop-opacity=".5"/>
+</linearGradient>
+</defs>
+<path d="M72 459q98 12 196 0v9q-4 7 -98 8Q77 476 72 468Z" fill="url(#metal)" />
+<path d="M72 464Q170 480 268 464" fill="none" stroke="white" stroke-width="2" opacity="0.7"/>
+<path d="M69 44Q70 59 56 75Q49 83 49 96V420Q49 438 64 447L71 462Q170 477 269 462L276 446Q291 435 291 420V96Q291 82 284 75Q270 58 271 44Z" fill="#ffc911" />
+<defs>
+<clipPath id="body">
+<path d="M69 44Q70 59 56 75Q49 83 49 96V420Q49 438 64 447L71 462Q170 477 269 462L276 446Q291 435 291 420V96Q291 82 284 75Q270 58 271 44Z" fill="#fff" />
+</clipPath>
+</defs>
+<g clip-path="url(#body)">
+<text x="170" y="129" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="800" fill="#261f36" textLength="133" lengthAdjust="spacingAndGlyphs" >T U N I S I A</text>
+<ellipse cx="170" cy="229" rx="77" ry="79" fill="#fff6ab" opacity="1"/>
+<ellipse cx="191" cy="214" rx="45" ry="45" fill="#ff6332" opacity="1"/>
+<path d="M95 271h18v-67h6v-12h-4l12-19 12 19h-4v12h6v53h9v-15h5q5-22 23-23l3-13 4 13q18 1 23 23h6v17h8v-8h8v20Z" fill="#261f36" />
+<path d="M92 278h156m-139 8h122" fill="none" stroke="#261f36" stroke-width="3" opacity="1"/>
+<text x="170" y="370" text-anchor="middle" font-family="Arial, sans-serif" font-size="87" font-weight="900" fill="#261f36" textLength="180" lengthAdjust="spacingAndGlyphs" >THI</text>
+<text x="170" y="399" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#261f36" textLength="151" lengthAdjust="spacingAndGlyphs" >H E R I T A G E   •   A I</text>
+<path d="M52 77Q170 68 288 77L279 60Q170 56 61 60Z" fill="#fff" opacity=".21"/>
+<path d="M47 418Q170 431 293 418L293 453L47 453Z" fill="#000" opacity=".16"/>
+<rect x="49" y="44" width="242" height="435" rx="0" fill="url(#top)" opacity="1"/>
+<rect x="49" y="44" width="242" height="435" rx="0" fill="url(#gloss)" opacity="1"/>
+<path d="M50 90Q170 83 290 90M53 429Q170 442 287 429" fill="none" stroke="#fff" stroke-width="2" opacity="0.42"/>
+</g>
+<path d="M69 44Q70 59 56 75Q49 83 49 96V420Q49 438 64 447L71 462Q170 477 269 462L276 446Q291 435 291 420V96Q291 82 284 75Q270 58 271 44Z" fill="none" stroke="#22123c" stroke-width="1.4" opacity="0.38"/>
+<rect x="63" y="31" width="214" height="18" rx="7" fill="url(#metal)" opacity="1"/>
+<ellipse cx="170" cy="32" rx="105" ry="7" fill="#d7e5e8" opacity="1"/>
+<ellipse cx="170" cy="32" rx="96" ry="5" fill="#73798c" opacity="1"/>
+<ellipse cx="170" cy="33" rx="85" ry="4" fill="#bdc6ce" opacity="1"/>
+<ellipse cx="177" cy="34" rx="22" ry="2" fill="#363845" opacity="1"/>
+<path d="M68 35Q170 44 272 35" fill="none" stroke="white" stroke-width="2" opacity="0.69"/>
+</svg>

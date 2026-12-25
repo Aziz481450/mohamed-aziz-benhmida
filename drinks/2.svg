@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="500" viewBox="0 0 340 500" role="img" aria-label="Souk Zitouna">
+<defs>
+<linearGradient id="metal" >
+<stop offset="0%" stop-color="#242336"/>
+<stop offset="5%" stop-color="#5b5e7b"/>
+<stop offset="12%" stop-color="#c2bfc7"/>
+<stop offset="22%" stop-color="#ffffff"/>
+<stop offset="27%" stop-color="#c7cae2"/>
+<stop offset="40%" stop-color="#61677c"/>
+<stop offset="57%" stop-color="#9097ae"/>
+<stop offset="70%" stop-color="#f0f8ff"/>
+<stop offset="87%" stop-color="#c9d6e3"/>
+<stop offset="95%" stop-color="#555769"/>
+<stop offset="100%" stop-color="#6d7589"/>
+</linearGradient>
+<linearGradient id="gloss" >
+<stop offset="0%" stop-color="#0c082b" stop-opacity=".48"/>
+<stop offset="4%" stop-color="#363147" stop-opacity=".18"/>
+<stop offset="10%" stop-color="#ffffff" stop-opacity=".08"/>
+<stop offset="16%" stop-color="#ffffff" stop-opacity=".34"/>
+<stop offset="18%" stop-color="#ffffff" stop-opacity=".1"/>
+<stop offset="24%" stop-color="#ffffff" stop-opacity=".03"/>
+<stop offset="34%" stop-color="#140a35" stop-opacity=".09"/>
+<stop offset="51%" stop-color="#ffffff" stop-opacity="0"/>
+<stop offset="70%" stop-color="#ffffff" stop-opacity=".08"/>
+<stop offset="78%" stop-color="#ffffff" stop-opacity=".27"/>
+<stop offset="82%" stop-color="#ffffff" stop-opacity=".03"/>
+<stop offset="94%" stop-color="#0c0924" stop-opacity=".35"/>
+<stop offset="100%" stop-color="#231c4b" stop-opacity=".16"/>
+</linearGradient>
+<linearGradient id="top" x2="0" y2="1">
+<stop offset="0%" stop-color="#0e1233" stop-opacity=".44"/>
+<stop offset="6%" stop-color="#ffffff" stop-opacity=".12"/>
+<stop offset="13%" stop-color="#ffffff" stop-opacity="0"/>
+<stop offset="79%" stop-color="#ffffff" stop-opacity="0"/>
+<stop offset="96%" stop-color="#11082d" stop-opacity=".18"/>
+<stop offset="100%" stop-color="#150a28" stop-opacity=".5"/>
+</linearGradient>
+</defs>
+<defs>
+<linearGradient id="glass" >
+<stop offset="0%" stop-color="#042f24"/>
+<stop offset="7%" stop-color="#125e39"/>
+<stop offset="20%" stop-color="#68971a"/>
+<stop offset="39%" stop-color="#27701e"/>
+<stop offset="61%" stop-color="#69b821"/>
+<stop offset="81%" stop-color="#338d32"/>
+<stop offset="95%" stop-color="#10361f"/>
+<stop offset="100%" stop-color="#5a871e"/>
+</linearGradient>
+</defs>
+<path d="M132 48H208L211 109Q215 133 244 158Q267 176 267 211V439Q267 473 244 474Q170 480 96 474Q73 473 73 439V211Q73 176 96 158Q125 133 129 109Z" fill="url(#glass)" />
+<defs>
+<clipPath id="body">
+<path d="M132 48H208L211 109Q215 133 244 158Q267 176 267 211V439Q267 473 244 474Q170 480 96 474Q73 473 73 439V211Q73 176 96 158Q125 133 129 109Z" fill="#fff" />
+</clipPath>
+</defs>
+<g clip-path="url(#body)">
+<rect x="73" y="421" width="194" height="54" rx="0" fill="#0c4d31" opacity="0.62"/>
+<path d="M73 232Q170 216 267 232V392Q170 411 73 392Z" fill="#fff4b9" />
+<ellipse cx="170" cy="318" rx="78" ry="72" fill="#ffcc37" opacity="1"/>
+<path d="M107 368V302C107 275 139 272 170 254C201 272 233 275 233 302V368Z" fill="#0d4428" />
+<path d="M155 322q29 -15 32 -48" fill="none" stroke="#f7dd6c" stroke-width="4" opacity="1"/>
+<path d="M178 298Q170 268 145 277Q153 302 178 298M181 290Q207 293 212 270Q190 270 181 290" fill="#b5e050" />
+<ellipse cx="169" cy="303" rx="13" ry="14" fill="#e9ed96" opacity="1"/>
+<text x="170" y="347" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-weight="900" fill="#fffedb" textLength="115" lengthAdjust="spacingAndGlyphs" >ZITOUNA</text>
+<text x="170" y="388" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="900" fill="#0d4428" textLength="89" lengthAdjust="spacingAndGlyphs" >S O U K</text>
+<rect x="70" y="115" width="200" height="365" rx="0" fill="url(#gloss)" opacity="1"/>
+<path d="M106 170Q89 182 89 207M89 219V225" fill="none" stroke="#fff" stroke-width="8" opacity="0.74"/>
+<path d="M79 446Q170 456 261 446" fill="none" stroke="#bcf657" stroke-width="4" opacity="0.59"/>
+</g>
+<rect x="125" y="54" width="90" height="12" rx="5" fill="#163c26" opacity="1"/>
+<g transform="translate(170 27)">
+<rect x="-45.5" y="0" width="91" height="25" rx="6" fill="#ffbe20" opacity="1"/>
+<rect x="-42.5" y="4" width="2" height="17" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-37.5" y="4" width="2" height="17" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-32.5" y="4" width="2" height="17" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-27.5" y="4" width="2" height="17" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-22.5" y="4" width="2" height="17" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-17.5" y="4" width="2" height="17" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-12.5" y="4" width="2" height="17" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-7.5" y="4" width="2" height="17" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-2.5" y="4" width="2" height="17" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="2.5" y="4" width="2" height="17" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="7.5" y="4" width="2" height="17" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="12.5" y="4" width="2" height="17" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="17.5" y="4" width="2" height="17" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="22.5" y="4" width="2" height="17" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="27.5" y="4" width="2" height="17" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="32.5" y="4" width="2" height="17" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="37.5" y="4" width="2" height="17" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="42.5" y="4" width="2" height="17" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-45.5" y="0" width="91" height="25" rx="6" fill="url(#gloss)" opacity="1"/>
+<ellipse cx="0" cy="2" rx="42.5" ry="3" fill="#ffbe20" opacity="1"/>
+<path d="M-40.5 4h81" fill="none" stroke="#fff" stroke-width="2" opacity="0.43"/>
+<rect x="-44.5" y="26" width="89" height="7" rx="2" fill="#ffbe20" opacity="1"/>
+<rect x="-44.5" y="26" width="89" height="7" rx="2" fill="url(#gloss)" opacity="1"/>
+</g>
+</svg>

@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="500" viewBox="0 0 340 500" role="img" aria-label="Towards Failure">
+<defs>
+<linearGradient id="metal" >
+<stop offset="0%" stop-color="#242336"/>
+<stop offset="5%" stop-color="#5b5e7b"/>
+<stop offset="12%" stop-color="#c2bfc7"/>
+<stop offset="22%" stop-color="#ffffff"/>
+<stop offset="27%" stop-color="#c7cae2"/>
+<stop offset="40%" stop-color="#61677c"/>
+<stop offset="57%" stop-color="#9097ae"/>
+<stop offset="70%" stop-color="#f0f8ff"/>
+<stop offset="87%" stop-color="#c9d6e3"/>
+<stop offset="95%" stop-color="#555769"/>
+<stop offset="100%" stop-color="#6d7589"/>
+</linearGradient>
+<linearGradient id="gloss" >
+<stop offset="0%" stop-color="#0c082b" stop-opacity=".48"/>
+<stop offset="4%" stop-color="#363147" stop-opacity=".18"/>
+<stop offset="10%" stop-color="#ffffff" stop-opacity=".08"/>
+<stop offset="16%" stop-color="#ffffff" stop-opacity=".34"/>
+<stop offset="18%" stop-color="#ffffff" stop-opacity=".1"/>
+<stop offset="24%" stop-color="#ffffff" stop-opacity=".03"/>
+<stop offset="34%" stop-color="#140a35" stop-opacity=".09"/>
+<stop offset="51%" stop-color="#ffffff" stop-opacity="0"/>
+<stop offset="70%" stop-color="#ffffff" stop-opacity=".08"/>
+<stop offset="78%" stop-color="#ffffff" stop-opacity=".27"/>
+<stop offset="82%" stop-color="#ffffff" stop-opacity=".03"/>
+<stop offset="94%" stop-color="#0c0924" stop-opacity=".35"/>
+<stop offset="100%" stop-color="#231c4b" stop-opacity=".16"/>
+</linearGradient>
+<linearGradient id="top" x2="0" y2="1">
+<stop offset="0%" stop-color="#0e1233" stop-opacity=".44"/>
+<stop offset="6%" stop-color="#ffffff" stop-opacity=".12"/>
+<stop offset="13%" stop-color="#ffffff" stop-opacity="0"/>
+<stop offset="79%" stop-color="#ffffff" stop-opacity="0"/>
+<stop offset="96%" stop-color="#11082d" stop-opacity=".18"/>
+<stop offset="100%" stop-color="#150a28" stop-opacity=".5"/>
+</linearGradient>
+</defs>
+<defs>
+<linearGradient id="fruit" >
+<stop offset="0%" stop-color="#d11339"/>
+<stop offset="27%" stop-color="#ff634e"/>
+<stop offset="65%" stop-color="#ff3828"/>
+<stop offset="88%" stop-color="#e51a33"/>
+<stop offset="100%" stop-color="#ff7541"/>
+</linearGradient>
+</defs>
+<path d="M96 96H244L268 132V393L256 451Q254 475 231 475H109Q86 475 84 451L72 393V132Z" fill="url(#fruit)" />
+<defs>
+<clipPath id="body">
+<path d="M96 96H244L268 132V393L256 451Q254 475 231 475H109Q86 475 84 451L72 393V132Z" fill="#fff" />
+</clipPath>
+</defs>
+<g clip-path="url(#body)">
+<rect x="72" y="143" width="196" height="249" rx="0" fill="#181429" opacity="1"/>
+<path d="M63 188l218 -104v6L63 194Z" fill="#ed1837" />
+<path d="M63 200l218 -104v6L63 206Z" fill="#ed1837" />
+<path d="M63 212l218 -104v6L63 218Z" fill="#ed1837" />
+<path d="M63 224l218 -104v6L63 230Z" fill="#ed1837" />
+<path d="M63 236l218 -104v6L63 242Z" fill="#ed1837" />
+<path d="M63 248l218 -104v6L63 254Z" fill="#ed1837" />
+<path d="M63 260l218 -104v6L63 266Z" fill="#ed1837" />
+<path d="M76 317L261 255L155 394L176 318L76 400L118 331Z" fill="#ff5728" />
+<text x="162" y="303" text-anchor="middle" font-family="Arial,sans-serif" font-size="100" font-weight="900" fill="#fcffeb" textLength="143" lengthAdjust="spacingAndGlyphs" font-style="italic">TF</text>
+<text x="170" y="423" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="900" fill="#fff" textLength="134" lengthAdjust="spacingAndGlyphs" >TOWARDS</text>
+<text x="170" y="444" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="900" fill="#fff" textLength="133" lengthAdjust="spacingAndGlyphs" >FAILURE</text>
+<rect x="71" y="99" width="198" height="376" rx="0" fill="url(#gloss)" opacity="1"/>
+</g>
+<rect x="130" y="31" width="80" height="37" rx="6" fill="#202231" opacity="1"/>
+<rect x="124" y="26" width="92" height="17" rx="8" fill="#ff4529" opacity="1"/>
+<rect x="130" y="31" width="80" height="37" rx="6" fill="url(#gloss)" opacity="1"/>
+<g transform="translate(170 55)">
+<rect x="-93.5" y="0" width="187" height="43" rx="6" fill="#201e2c" opacity="1"/>
+<rect x="-90.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-85.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-80.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-75.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-70.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-65.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-60.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-55.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-50.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-45.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-40.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-35.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-30.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-25.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-20.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-15.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-10.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-5.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-0.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="4.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="9.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="14.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="19.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="24.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="29.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="34.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="39.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="44.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="49.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="54.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="59.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="64.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="69.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="74.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="79.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="84.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="89.5" y="4" width="2" height="35" rx="1" fill="#fff" opacity="0.28"/>
+<rect x="-93.5" y="0" width="187" height="43" rx="6" fill="url(#gloss)" opacity="1"/>
+<ellipse cx="0" cy="2" rx="90.5" ry="3" fill="#201e2c" opacity="1"/>
+<path d="M-88.5 4h177" fill="none" stroke="#fff" stroke-width="2" opacity="0.43"/>
+<rect x="-92.5" y="44" width="185" height="7" rx="2" fill="#201e2c" opacity="1"/>
+<rect x="-92.5" y="44" width="185" height="7" rx="2" fill="url(#gloss)" opacity="1"/>
+</g>
+</svg>
